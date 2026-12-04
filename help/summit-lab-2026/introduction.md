@@ -48,7 +48,7 @@ In fünf Übungen erfahren Sie, wie Sie mit Adobe Journey Optimizer ein Entschei
 
 >[!VIDEO](https://video.tv.adobe.com/v/3489058/?learn=on&enablevpops)
 
-Die Summit Lab-Arbeitsmappe [ finden Sie hier](https://adobelabs.dev/events/summit26/developers/l610/).
+Die Summit Lab-Arbeitsmappe [&#x200B; finden Sie hier](https://adobelabs.dev/events/summit26/developers/l610/).
 
 >[!NOTE]
 >
