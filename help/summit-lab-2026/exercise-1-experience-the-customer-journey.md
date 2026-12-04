@@ -1,11 +1,11 @@
 ---
 title: Erleben Sie die Kunden-Journey
-description: Erkunden Sie das End-to-End-Kundenerlebnis auf der Demoseite von SecurFinancial - vom anonymen Besucher zum registrierten Benutzer mit einem personalisierten Produktangebot über einen Darlehensantrag, der eine Echtzeit-SMS Trigger - alles von Adobe Journey Optimizer koordiniert.
+description: Erkunden Sie die SecurFinancial-Kunden-Journey, von anonymen Besuchern über personalisierte Produktangebote bis hin zu einer durch einen Kreditantrag ausgelösten SMS.
 feature: Journeys, Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Technical Video
-duration: 198
+role: Developer, User
+level: Intermediate
+doc-type: Tutorial
+duration: 199
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21187
 recommendations: noCatalog, noDisplay
@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Customer experience
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '92'
+source-wordcount: '73'
 ht-degree: 0%
 ---
 
@@ -50,4 +50,4 @@ ht-degree: 0%
 
 Erkunden Sie das End-to-End-Kundenerlebnis auf der SecurFinancial-Demoseite - vom anonymen Besucher bis zum registrierten Benutzer mit einem personalisierten Produktangebot über einen Kreditantrag, der eine Echtzeit-SMS Trigger, alles von Adobe Journey Optimizer orchestriert.
 
->[!VIDEO](https://video.tv.adobe.com/v/3490195/?captions=ger&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3489999/?learn=on&enablevpops)

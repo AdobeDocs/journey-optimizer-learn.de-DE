@@ -1,12 +1,11 @@
 ---
 title: 'Übung 3: Erstellen einer Rangfolgenmethode und einer Auswahlstrategie'
-description: Erstellen Sie ein personalisiertes KI-Optimierungsmodell und eine regelbasierte Rangfolgenformel und stellen Sie dann Ihre Angebotssammlung, Eignungsregeln und Rangfolgenmethode in einer wiederverwendbaren Auswahlstrategie zusammen.
-feature: Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Tutorial
-duration:
-last-substantial-update: 2026-11-20
+description: Erstellen Sie ein KI-Optimierungsmodell und eine Rangfolgenformel und kombinieren Sie dann Angebote, Eignungsregeln und Rangfolgen zu einer wiederverwendbaren Auswahlstrategie.
+role: Developer, User
+level: Intermediate
+doc-type: Technical Video
+duration: 459
+last-substantial-update: 2026-12-04
 jira: KT-23210
 index: false
 recommendations: noCatalog, noDisplay
@@ -34,9 +33,9 @@ level_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 02a0931f8d9ae06241d6f78cee47c61ba70bd2bb
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '72'
+source-wordcount: '65'
 ht-degree: 0%
 ---
 
@@ -44,4 +43,4 @@ ht-degree: 0%
 
 Erstellen Sie ein personalisiertes KI-Optimierungsmodell und eine regelbasierte Rangfolgenformel und stellen Sie dann Ihre Angebotssammlung, Eignungsregeln und Rangfolgenmethode in einer wiederverwendbaren Auswahlstrategie zusammen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508724/?captions=ger&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508717/?learn=on&enablevpops)

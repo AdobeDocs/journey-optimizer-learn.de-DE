@@ -1,11 +1,11 @@
 ---
 title: 'Vorlesung 1: Funktionsweise von Experience Decisioning'
-description: Erfahren Sie, wie Adobe Journey Optimizer Decisioning das relevanteste Angebot für jeden Kunden auswählt und bereitstellt - von Angebotspools und -sammlungen über Eignungsfilterung und Rangfolge bis hin zu Auswahlstrategien und Entscheidungsrichtlinien.
+description: Erfahren Sie, wie Adobe Journey Optimizer Decisioning Angebotssammlungen, Eignungsregeln, Ranking- und Auswahlstrategien verwendet, um relevante Angebote bereitzustellen.
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
+role: Developer, User
+level: Intermediate
 doc-type: Technical Video
-duration: 499
+duration: 500
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21188
 index: false
@@ -32,9 +32,9 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '76'
+source-wordcount: '63'
 ht-degree: 0%
 ---
 
