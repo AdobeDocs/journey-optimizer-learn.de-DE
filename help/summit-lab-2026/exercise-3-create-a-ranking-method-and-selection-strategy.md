@@ -43,4 +43,4 @@ ht-degree: 0%
 
 Erstellen Sie ein personalisiertes KI-Optimierungsmodell und eine regelbasierte Rangfolgenformel und stellen Sie dann Ihre Angebotssammlung, Eignungsregeln und Rangfolgenmethode in einer wiederverwendbaren Auswahlstrategie zusammen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508717/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508724/?captions=ger&learn=on&enablevpops)
