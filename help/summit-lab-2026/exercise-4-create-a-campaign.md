@@ -1,12 +1,11 @@
 ---
-title: 'Übung 4: Erstellen einer Kampagne zur Bereitstellung einer Web-Entscheidung'
-description: Verknüpfen einer Auswahlstrategie mit einem Code-basierten Erlebnis für die Echtzeit-Personalisierung von Webbannern.
-feature: Campaigns, Code-based Experiences
-role: User
-level: Beginner, Intermediate
-doc-type: Tutorial
-duration:
-last-substantial-update: 2026-11-18
+title: 'Übung 4: Bereitstellen einer Web-Entscheidung mit einer Kampagne'
+description: In dieser Übung verknüpfen Sie eine Auswahlstrategie mit einem Code-basierten Erlebnis für die Echtzeit-Personalisierung von Webbannern.
+role: Developer, User
+level: Intermediate
+doc-type: Technical Video
+duration: 578
+last-substantial-update: 2026-12-04
 jira: KT-23180
 index: false
 autotag-review: '2026-05-14T18:11:56.742Z'
@@ -34,13 +33,13 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 61aed3afd36bd2d4c37d08e0b7a1590bac86400d
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
 source-wordcount: '56'
 ht-degree: 0%
 ---
 
-# Übung 4: Erstellen einer Kampagne zur Bereitstellung einer Entscheidung auf der Website
+# Übung 4: Bereitstellen einer Web-Entscheidung mit einer Kampagne
 
 In dieser Übung verknüpfen Sie eine Auswahlstrategie mit einem Code-basierten Erlebnis für die Echtzeit-Personalisierung von Webbannern.
 

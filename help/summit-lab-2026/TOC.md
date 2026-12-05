@@ -1,8 +1,9 @@
 ---
 user-guide-title: KI-gestützte Entscheidungsfindung für Web-Erlebnisse in Adobe Journey Optimizer
 user-guide-description: In diesem Labor erfahren Sie, wie Sie ein Entscheidungssystem mit Adobe Journey Optimizer erstellen. Sie konfigurieren eine Logik, die unter Berücksichtigung des Finanzprofils und von Echtzeit-Aktionen das für jeden Kunden am besten geeignete Produktangebot identifiziert, und stellen es dann konsistent über ein Webbanner und SMS bereit.
-role: User
-level: Beginner,Intermediate
+role: Developer, User
+level: Intermediate
+doc-type: Tutorial
 breadcrumb-title: KI-gestützte Entscheidungsfindung für Web-Erlebnisse
 breadcrumb-url: /docs/journey-optimizer-learn/summit-labs/ai-powered-decisioning-for-web-experiences/introduction
 auto-video-transcripts: true
@@ -21,16 +22,15 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 690bace76fc718e0892ed4bf54a15b0ff6b4d2ac
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '116'
+source-wordcount: '111'
 ht-degree: 0%
 ---
 
 # KI-gestützte Entscheidungen für Web-Erlebnisse {#ai-powered-decisioning-for-web-experiences}
 
 + [Einführung](/help/summit-lab-2026/introduction.md)
-+ [Einrichten der Laborumgebung](/help/summit-lab-2026/set-up-the-lab-environment.md)
 + [Übung 1: Erleben Sie die Kunden-Journey](/help/summit-lab-2026/exercise-1-experience-the-customer-journey.md)
 + [Vorlesung 1: Funktionsweise von Experience Decisioning](/help/summit-lab-2026/lecture-1-how-experience-decisioning-works.md)
 + [Übung 2 - Unter der Haube - Regeln für Angebote, Sammlungen und Entscheidungen](/help/summit-lab-2026/exercise-2-under-the-hood.md)

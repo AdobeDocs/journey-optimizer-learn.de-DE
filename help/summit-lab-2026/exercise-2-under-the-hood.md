@@ -1,11 +1,11 @@
 ---
 title: Unter der Haube - Regeln für Angebote, Sammlungen und Entscheidungen
-description: Erfahren Sie, wie Angebote, Sammlungen und Eignungsregeln in Adobe Journey Optimizer Decisioning konfiguriert werden, um zu steuern, welche Kundinnen und Kunden sich für welches Produktangebot qualifizieren.
+description: Erfahren Sie, wie in Adobe Journey Optimizer Decisioning Angebote, Sammlungen und Eignungsregeln bestimmt werden, welche Kunden für Produktangebote qualifiziert sind.
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Tutorial
-duration: 567
+role: Developer, User
+level: Intermediate
+doc-type: Technical Video
+duration: 568
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21209
 index: false
@@ -33,9 +33,9 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '64'
+source-wordcount: '60'
 ht-degree: 0%
 ---
 
