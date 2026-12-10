@@ -28,7 +28,7 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: dc29219ecc60b914f89ab5f7f8a67b67dfcd491a
 workflow-type: tm+mt
 source-wordcount: '3810'
 ht-degree: 36%
@@ -36,11 +36,11 @@ ht-degree: 36%
 
 # Konfigurieren und starten
 
-Für **Administratoren** und **Entwickler mobiler Apps** wird in diesem Abschnitt gezeigt, wie Sie mobile und Web-Kanäle in Adobe Journey Optimizer konfigurieren und starten. Es behandelt Voraussetzungen, Berechtigungen und Platform-Unterstützung und führt Sie dann durch die Erstellung App-spezifischer Konfigurationen.
+Für **Administratoren** und **Entwickler von Mobile Apps** wird in diesem Abschnitt gezeigt, wie Sie in Adobe Journey Optimizer Mobile- und Web-Kanäle konfigurieren und starten. Es behandelt Voraussetzungen, Berechtigungen und Platform-Unterstützung und führt Sie dann durch die Erstellung App-spezifischer Konfigurationen.
 
 >[!IMPORTANT]
 >
-> Wenn Sie neu bei Journey Optimizer und Experience Platform sind, machen Sie sich mit den grundlegenden Konzepten des Daten-Managements in Journey Optimizer vertraut, indem Sie den folgenden Kurs absolvieren: [Engineer Data for Intelligent Journey Activation in Adobe Journey Optimizer](https://experienceleague.adobe.com/de/courses/ajo-engineer-data-for-intelligent-journey-activation){target="_blank"}
+> Wenn Sie neu bei Journey Optimizer und Experience Platform sind, machen Sie sich mit den grundlegenden Datenverwaltungskonzepten in Journey Optimizer vertraut, indem Sie diesen Kurs absolvieren: [Daten für die intelligente Journey-Aktivierung in Adobe Journey Optimizer entwickeln](https://experienceleague.adobe.com/de/courses/ajo-engineer-data-for-intelligent-journey-activation){target="_blank"}
 >
 
 ## Mobile-Funktionen in Adobe Journey Optimizer
@@ -54,16 +54,16 @@ Erfahren Sie, welche mobilen Funktionen Adobe Journey Optimizer für Entwickler,
 
 ### Mobile Push und In-App
 
-Mobile-Implementierungen in Journey Optimizer beginnen mit der **Adobe Experience Platform Mobile SDK**-Integration in Ihrer App. SDKs sind für die Datenerfassung und die Interaktion mit Adobe Experience Platform (AEP) und seinen Anwendungen wie Adobe Journey Optimizer (AJO) von entscheidender Bedeutung.
+Mobile-Implementierungen in Journey Optimizer beginnen mit der Integration von **Adobe Experience Platform Mobile SDK** in Ihre App. SDKs sind für die Datenerfassung und die Interaktion mit Adobe Experience Platform (AEP) und seinen Anwendungen wie Adobe Journey Optimizer (AJO) von entscheidender Bedeutung.
 
 #### Was ist die Mobile SDK:
 
 Die mobile SDK:
 
 * Sammelt App-Ereignisse (Bildschirmansichten, Tippen, Käufe, Lebenszyklus-Ereignisse usw.) und sendet sie an die **Adobe Experience Platform Edge Network**.
-* Verwaltet **Identität** und **Einverständnis**, sodass Journey Optimizer Kundenprofile sicher erstellen und verwenden kann.
+* Verwaltet **Identität** und **Einverständnis**, damit Journey Optimizer Kundenprofile sicher erstellen und verwenden kann.
 * Registriert und aktualisiert **Push-Token** und sendet **Push- und In-App-Tracking-Ereignisse** zurück an Adobe Experience Platform.
-* lässt sich mit der **[Journey Optimizer Mobile](https://developer.adobe.com/client-sdks/edge/adobe-journey-optimizer)** Erweiterung integrieren, damit Nachrichten durchgängig gesendet, gerendert und gemessen werden können.
+* Integriert mit der **[Journey Optimizer Mobile-Erweiterung](https://developer.adobe.com/client-sdks/edge/adobe-journey-optimizer)**, damit Nachrichten End-to-End bereitgestellt, gerendert und gemessen werden können.
 
 Ohne die in Ihrer App integrierte Mobile SDK kann Journey Optimizer nicht zuverlässig:
 
@@ -80,16 +80,16 @@ Für neue mobile In-App- und Push-Implementierungen ist die Einrichtung geführt
 >Vergewissern Sie sich, dass Sie Folgendes haben:
 >
 > * **Adobe Journey Optimizer** (AJO) für Ihre Organisation bereitgestellt.
-> * Zugriff auf Adobe Experience Platform mit [Berechtigungen für Datenerfassung und Journey Optimizer](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/configuration/guided-setup/set-mobile-config#:~:text=Required%20permissions).
+> * Zugriff auf Adobe Experience Platform mit [Datenerfassungs- und Journey Optimizer-Berechtigungen](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/configuration/guided-setup/set-mobile-config#:~:text=Required%20permissions).
 > * Administratorrechte in AJO für Kanal- und Konfigurationseinstellungen.
 > * Zugriff auf den Quellcode Ihrer Mobile App (iOS, Android oder plattformübergreifendes Framework).
 > * Für Ihre App sind die erforderlichen Funktionen auf Betriebssystemebene aktiviert (z. B. Push-Berechtigungen, Erweiterungen des Benachrichtigungs-Service, Hintergrundmodi).
-> * Wenn Sie die vorhandene Konfigurationsoption verwenden, stellen Sie sicher, dass Sie die ([&#x200B; Adobe Experience Platform Mobile SDK-Versionen verwenden](https://developer.adobe.com/client-sdks/home/current-sdk-versions/){target="_blank"}
+> * Wenn Sie die vorhandene Konfigurationsoption verwenden, stellen Sie sicher, dass Sie die [aktuellen Adobe Experience Platform Mobile SDK-Versionen](https://developer.adobe.com/client-sdks/home/current-sdk-versions/){target="_blank"} verwenden
 
 
 >[!VIDEO](https://video.tv.adobe.com/v/3449631/?captions=ger&learn=on)
 
-Weitere Informationen finden Sie [Erste Schritte mit der Einrichtung geführter Kanäle](https://experienceleague.adobe.com/docs/journey-optimizer/using/configuration/guided-setup/set-mobile-config.html?lang=de){target="_blank"}
+Weitere Informationen finden Sie unter [Erste Schritte mit der Einrichtung geführter Kanäle](https://experienceleague.adobe.com/docs/journey-optimizer/using/configuration/guided-setup/set-mobile-config.html?lang=de){target="_blank"}
 
 
 #### Manuelle Konfiguration des Push-Kanals
@@ -148,7 +148,7 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="https://experienceleague.adobe.com/de/docs/journey-optimizer/using/channels/push/push-config/push-configuration" target="_blank" rel="referrer" title="Konfiguration von Push-Benachrichtigungen">Konfiguration von Push-Benachrichtigungen</a>
+                        Konfiguration von <a href="https://experienceleague.adobe.com/de/docs/journey-optimizer/using/channels/push/push-config/push-configuration" target="_blank" rel="referrer" title="Konfiguration von Push-Benachrichtigungen">Push-Benachrichtigungen</a>
                     </p>
                     <p class="is-size-6">Erfahren Sie, wie Sie Ihre Umgebung für das Senden von Push-Benachrichtigungen mit Journey Optimizer konfigurieren</p>
                 </div>
@@ -247,14 +247,14 @@ CARDS
 
 #### Checkliste für die Eignung für Mobile SDK
 
-Bevor Sie die App an Marketing-Fachleute übergeben, bestätigen Sie in **[Assurance](https://developer.adobe.com/client-sdks/home/base/assurance/){target="_blank"}** dass:
+Bevor Sie die App an Marketing-Fachleute übergeben, bestätigen Sie in **[Assurance](https://developer.adobe.com/client-sdks/home/base/assurance/){target="_blank"}**, dass:
 
 >[!SUCCESS]
 > 
-> [ ] Core SDK + Journey Optimizer-Erweiterungen geladen werden,\
-> [ ] Ereignisse fließen im richtigen Datenstrom und in den richtigen Datensätzen ab,\
+> [ ] Core SDK + Journey Optimizer-Erweiterungen werden geladen,\
+> [ ] Ereignisse fließen im richtigen Datenstrom und in den richtigen Datensätzen,\
 > [ ]Identität und Einverständnis sind bei allen wichtigen Ereignissen vorhanden,\
-> [ ] Push-Token und -Interaktionen werden verfolgt und\
+> [ ] Push-Token und Interaktionen werden verfolgt und\
 > [ ] Mindestens eine Test-In-App-Nachricht oder -Inhaltskarte wurde angezeigt und als Impression aufgezeichnet.
 
 
@@ -306,22 +306,22 @@ Live-Aktivitäten liefern dauerhafte Aktualisierungen in Echtzeit auf dem iOS-Sp
 >
 > * iOS 16.1+ für grundlegende Live-Aktivitäten, iOS 17.2+ für Push-to-Start-Unterstützung und iOS 18+ für Broadcast-Kanal-Unterstützung.
 > * Xcode 14.0+ und Swift 5.7+.
-> * AEP Mobile SDK: iOS Messaging 5.11.0 oder höher sowie die **AEPMessagingLiveActivity**-Erweiterung und Apple **ActivityKit**.
+> * AEP Mobile SDK: iOS Messaging 5.11.0 oder höher sowie die Erweiterung **AEPMessagingLiveActivity** und das **ActivityKit** von Apple.
 
 So konfigurieren Sie die Mobile SDK für Live-Aktivitäten:
 
-1. Importieren Sie die **AEPM**, **AEPMessagingLiveActivity** und **ActivityKit** in Ihr iOS-Projekt.
-2. Definieren Sie die Attribute Ihrer Aktivität in einer Struktur, die der `LiveActivityAttributes` entspricht, mit einer `liveActivityData`-Eigenschaft (`liveActivityID` für einzelne Benutzer oder `channelID` für Sendungen) und einer `ContentState` Struktur für die dynamischen Inhalte, die im Laufe der Zeit aktualisiert werden.
-3. Rufen Sie `Messaging.registerLiveActivity()` nach der Initialisierung von SDK in Ihrem AppDelegate auf, um die Token-Erfassung und Lebenszyklusverwaltung zu aktivieren.
-4. Implementieren Sie eine `ActivityConfiguration`, um die Widget-Benutzeroberfläche für den Sperrbildschirm und Dynamic Island zu definieren.
+1. Importieren Sie die Frameworks **AEPMMessaging**, **AEPMessagingLiveActivity** und **ActivityKit** in Ihr iOS-Projekt.
+2. Definieren Sie die Attribute Ihrer Aktivität in einer Struktur, die `LiveActivityAttributes` entspricht, mit einer `liveActivityData`-Eigenschaft (`liveActivityID` für einzelne Benutzer oder `channelID` für Sendungen) und einer `ContentState`-Struktur für den dynamischen Inhalt, der im Laufe der Zeit aktualisiert wird.
+3. Rufen Sie `Messaging.registerLiveActivity()` in Ihrem AppDelegate nach der Initialisierung von SDK auf, um die Token-Erfassung und Lebenszyklusverwaltung zu aktivieren.
+4. Implementieren Sie eine `ActivityConfiguration`, um die Widget-Benutzeroberfläche für den Sperrbildschirm und die dynamische Insel zu definieren.
 5. Optional können Sie Trigger-Aktivitäten lokal vom Code Ihrer App aus starten, aktualisieren und sie remote von Journey Optimizer aus senden.
 6. Implementieren Sie optional `LiveActivityAssuranceDebuggable`, um Live-Aktivitäten in Adobe Assurance zu debuggen.
 
-Die vollständige Konfigurationsreferenz, einschließlich der Einrichtung von Android, finden Sie unter [Konfigurieren von Live-Aktivitäten](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/channels/live-activity/configure-live-activity/mobile-live-configuration-sdk){target="_blank"}.
+Die vollständige Konfigurationsreferenz, einschließlich Android-Setup, finden Sie unter [Konfigurieren der Live-Aktivität](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/channels/live-activity/configure-live-activity/mobile-live-configuration-sdk){target="_blank"}.
 
 ### WhatsApp
 
-Erfahren Sie, wie Sie den **WhatsApp-Kanal“ konfigurieren**:
+Erfahren Sie, wie Sie den **WhatsApp-Kanal** konfigurieren:
 
 <!--
 CARDS
@@ -358,7 +358,7 @@ CARDS
 
 ### SMS/MMS/RCS
 
-Konfigurieren Sie **SMS-/MMS-/**-Kanäle) mit den Standardanbietern (Twilio, Synch oder Infobip) oder verwenden Sie einen benutzerdefinierten SMS-Anbieter:
+Konfigurieren Sie **SMS-/MMS-/RCS-Kanäle** mit den Standardanbietern (Twilio, Sinch oder Infobip) oder verwenden Sie einen benutzerdefinierten SMS-Anbieter:
 
 <!--
 CARDS
@@ -499,7 +499,7 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="https://experienceleague.adobe.com/de/docs/platform-learn/implement-mobile-sdk/app-implementation/consent" target="_blank" rel="referrer" title="Implementieren des Einverständnisses für Implementierungen von Platform Mobile SDK">Implementieren des Einverständnisses für Implementierungen von Platform Mobile SDK</a>
+                        <a href="https://experienceleague.adobe.com/de/docs/platform-learn/implement-mobile-sdk/app-implementation/consent" target="_blank" rel="referrer" title="Implementieren des Einverständnisses für Implementierungen von Platform Mobile SDK">Einverständnis für Implementierungen von Platform Mobile SDK implementieren</a>
                     </p>
                     <p class="is-size-6">Erfahren Sie, wie Sie das Einverständnis in einer Mobile App implementieren.</p>
                 </div>
@@ -570,7 +570,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="https://experienceleague.adobe.com/de/docs/journey-optimizer-learn/tutorials/data-governance-and-privacy/classify-data-using-lables" target="_blank" rel="referrer" title="Klassifizieren von Daten mithilfe von Labels">Klassifizieren von Daten mithilfe von Labels</a>
                     </p>
-                    <p class="is-size-6">Informationen darüber, wie Schemata und Datensätze mit Labels versehen können.</p>
+                    <p class="is-size-6">Informationen darüber, wie sich Schemata und Datensätze mit Labels versehen lassen.</p>
                 </div>
                 <a href="https://experienceleague.adobe.com/de/docs/journey-optimizer-learn/tutorials/data-governance-and-privacy/classify-data-using-lables" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Ansehen</span>
@@ -607,7 +607,7 @@ CARDS
 
 ## Häufige Implementierungsfehler und wie diese vermieden werden
 
-Die meisten Probleme mit Mobilgeräten haben ihren Ursprung in der **SDK- oder Datenerfassungskonfiguration** und nicht in den Journey Optimizer-Journey oder -Kampagnen selbst. Verwenden Sie die nachstehende Tabelle, um die Fehlerursache zu ermitteln, und erweitern Sie dann den entsprechenden Abschnitt, um weitere Details anzuzeigen.
+Die meisten Probleme mit Mobilgeräten haben ihren Ursprung in der **SDK- oder Datenerfassungskonfiguration**, nicht in den Journey Optimizer-Journey oder -Kampagnen selbst. Verwenden Sie die nachstehende Tabelle, um die Fehlerursache zu ermitteln, und erweitern Sie dann den entsprechenden Abschnitt, um weitere Details anzuzeigen.
 
 ### Fallstricke auf einen Blick
 
@@ -615,8 +615,8 @@ Die meisten Probleme mit Mobilgeräten haben ihren Ursprung in der **SDK- oder D
 |---|----------------------------------------------|-----------------------------------------------------|------------------------------------------|
 | 1 | Einrichtung des geführten Kanals schlägt fehl; kein oder geringer Traffic | [SDK-Versionen oder -Erweiterungen nicht abgestimmt](#1-sdk-versions-and-extensions-not-aligned-with-channel-requirements) | Aktualisieren von SDK-/Erweiterungsversionen; in Assurance validieren |
 | 2 | Tracking von Batches schlägt fehl; Fehler in AEP | [Datenströme oder Datensätze falsch konfiguriert](#2-misconfigured-datastreams-or-datasets) | Zuordnen von Ereignissen zu Ereignis-Datensätzen und Profilen zu Profil-Datensätzen |
-| 3 | Journey feuern nicht; seltsame Personalisierung | [Identität oder Einverständnis fehlt/inkonsistent](#3-missing-or-inconsistent-identity-and-consent) | Implementieren von Edge Identity &amp; Consent; Überprüfen in Assurance |
-| 4 | Kein Push-Versand oder Öffnungen in Berichten | [Push-Token-Registrierung oder -Tracking beschädigt](#4-push-token-registration-and-tracking-not-wired-correctly) | Fehlerbehebung bei Token-Registrierung und Interaktions-Tracking über SDK |
+| 3 | Journey feuern nicht; seltsame Personalisierung | [Identität oder Einverständnis fehlt/ist inkonsistent](#3-missing-or-inconsistent-identity-and-consent) | Implementieren von Edge Identity &amp; Consent; Überprüfen in Assurance |
+| 4 | Kein Push-Versand oder Öffnungen in Berichten | [Registrierung oder Tracking von Push-Token fehlerhaft](#4-push-token-registration-and-tracking-not-wired-correctly) | Fehlerbehebung bei Token-Registrierung und Interaktions-Tracking über SDK |
 | 5 | Keine In-App-Impressions trotz aktiver Kampagnen | [In-App-Nachrichten oder -Inhaltskarten werden nicht angezeigt](#5-in-app-messages-or-content-cards-not-displaying) | Überprüfen von Messaging-Erweiterungen, Triggern und Assurance-Entscheidungsantworten |
 
 ### Detaillierte Anleitungen pro Fallstrick
@@ -630,10 +630,10 @@ Die meisten Probleme mit Mobilgeräten haben ihren Ursprung in der **SDK- oder D
 * Einrichtung des geführten Kanals oder Kanalvalidierung schlägt fehl.
 * In Assurance fehlen Erweiterungen für Journey Optimizer, Edge oder Identity.
 
-**Was zu überprüfen**
+**Zu überprüfende Elemente**
 
-* Verwenden Sie die für die Einrichtung **geführten Kanals erforderlichen Erweiterungsversionen Mobile Core** und &lbrace;2 **Journey Optimizer)?**
-* In **Assurance** unter „Erweiterungen und Ereignisse“:
+* Verwenden Sie die für die Einrichtung geführter Kanäle erforderlichen Erweiterungsversionen **Mobile Core** und **Journey Optimizer**?
+* In **Assurance**, unter „Erweiterungen und Ereignisse“:
   * Werden die erwarteten Erweiterungen geladen?
   * Werden Ereignisse an die Edge Network gesendet und quittiert?
 
@@ -642,7 +642,7 @@ Die meisten Probleme mit Mobilgeräten haben ihren Ursprung in der **SDK- oder D
 * Führen Sie ein Upgrade auf die unterstützten Erweiterungsversionen für Mobile SDK und Journey Optimizer durch.
 * Erstellen Sie die App neu, stellen Sie erneut eine Verbindung mit Assurance her und führen Sie die Einrichtung des geführten Kanals erneut aus.
 
-Siehe: [Einrichten von Mobilgeräten und Web](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/configuration/guided-setup/set-mobile-config){target="_blank"}
+Siehe: [Einrichten von Mobile und Web](https://experienceleague.adobe.com/de/docs/journey-optimizer/using/configuration/guided-setup/set-mobile-config){target="_blank"}
 
 +++
 
@@ -653,12 +653,12 @@ Siehe: [Einrichten von Mobilgeräten und Web](https://experienceleague.adobe.com
 * Fehler bei der Datenaufnahme (z. B. „Aktualisierungen werden für Ereignisse nicht unterstützt„).
 * Push- oder In-App-Berichte zeigen wenig oder kein Tracking.
 
-**Was zu überprüfen**
+**Zu überprüfende Elemente**
 
-* Hat jemand **Systemschemata oder Datensätze) geändert,** für das Journey Optimizer-Tracking erstellt wurden?
+* Hat jemand **Systemschemata oder Datensätze** geändert, die für das Journey Optimizer-Tracking erstellt wurden?
 * In Ihrem **Datenstrom**:
-  * Sind Erlebnisereignisse einem (Ereignis **Datensatz zugeordnet**?
-  * Sind Profilattribute einem **Profildatensatz“**?
+  * Sind Erlebnisereignisse einem **Ereignisdatensatz** zugeordnet?
+  * Sind Profilattribute einem **Profildatensatz** zugeordnet?
 
 **Fehlerbehebung**
 
@@ -677,18 +677,18 @@ Siehe: [Fluss von Push-Benachrichtigungen in Adobe Journey Optimizer](https://ex
 * Personalization stimmt nicht mit dem Verhalten der Benutzenden in anderen Kanälen überein.
 * Ereignisse werden in Experience Platform angezeigt, Profile sehen jedoch fragmentiert aus.
 
-**Was zu überprüfen**
+**Zu überprüfende Elemente**
 
-* Wird **Identity for Edge Network** implementiert und eine stabile primäre ID (z. B. Anmelde-ID) gesendet?
-* Wird **Einverständnis für Edge Network** implementiert und aktualisiert, wenn sich die Voreinstellungen ändern?
+* Ist **Identität für Edge Network** implementiert und sendet eine stabile primäre ID (z. B. Anmelde-ID)?
+* Wird das **Einverständnis für Edge Network** implementiert und aktualisiert, wenn sich die Voreinstellungen ändern?
 * In **Assurance**:
   * Enthalten ausgehende Ereignisse Einverständniswerte?
   * Enthalten diese IDs konsistent ECID und Ihre primären IDs?
 
 **Fehlerbehebung**
 
-* Implementieren oder korrigieren Sie **Identity for Edge Network** in der App.
-* Implementieren Sie **Einverständnis für Edge Network** und verbinden Sie es mit der Einverständnis-Benutzeroberfläche Ihrer App.
+* **Identität für Edge Network** in der App implementieren oder korrigieren.
+* Implementieren Sie das **Einverständnis für Edge Network** und verbinden Sie es mit der Einverständnis-Benutzeroberfläche Ihrer App.
 * Testen Sie in Assurance erneut, bis Identität und Einverständnis bei allen relevanten Ereignissen angezeigt werden.
 
 Siehe: [Implementieren des Einverständnisses für Implementierungen von Platform Mobile SDK](https://experienceleague.adobe.com/de/docs/platform-learn/implement-mobile-sdk/app-implementation/consent){target="_blank"}
@@ -701,13 +701,13 @@ Siehe: [Implementieren des Einverständnisses für Implementierungen von Platfor
 * Benutzende erhalten nie Push-Benachrichtigungen, obwohl Kampagnen oder Journey ausgeführt werden.
 * Push-Berichte zeigen keine Öffnungen, Abbrüche oder Interaktionen.
 
-**Was zu überprüfen**
+**Zu überprüfende Elemente**
 
 * Registriert die App das Push-Token bei der Journey Optimizer-Erweiterung:
   * Bei der ersten Installation?
   * Nach jedem App-Update?
   * Wann immer das Betriebssystem das Token aktualisiert?
-* Wird beim Öffnen oder Schließen einer Benachrichtigung in Assurance das Tracking von Ereignissen angezeigt?
+* Wird in Assurance das Tracking von Ereignissen angezeigt, wenn ein Benutzer eine Benachrichtigung öffnet oder schließt?
 
 **Fehlerbehebung**
 
@@ -726,9 +726,9 @@ Siehe: [Fluss von Push-Benachrichtigungen in Adobe Journey Optimizer](https://ex
 * In-App-Nachrichten oder -Inhaltskarten werden trotz aktiver Kampagnen oder Journey nie angezeigt.
 * Berichte zeigen 0 Impressionen an.
 
-**Was zu überprüfen**
+**Zu überprüfende Elemente**
 
-* Sind **Journey Optimizer Mobile Messaging/In-App-Erweiterung** und **Messaging SDK** in der App installiert und registriert?
+* Sind die Erweiterungen **Journey Optimizer Mobile Messaging/In-App** und **Messaging SDK** in der App installiert und registriert?
 * In Ihrer **Tags**-Konfiguration:
   * Gibt es Regeln, die Trigger für die richtigen Ereignisse (z. B. Bildschirmansichten oder benutzerspezifische Ereignisse) anfordern?
 * In **Assurance**:
