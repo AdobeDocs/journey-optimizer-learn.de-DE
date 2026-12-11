@@ -54,7 +54,7 @@ Anstatt ein neues Schema zu erstellen, wird das vorhandene Erlebnisereignisschem
 
 In Adobe Experience Platform:
 
-- Öffnen Sie das vorhandene Erlebnisereignis-Schema _**Wetter-Schema**_, das Sie für wetterbasierte Angebote verwenden.
+- Öffnen Sie das vorhandene Erlebnisereignis-Schema _&#x200B;**Wetter-Schema**&#x200B;_, das Sie für wetterbasierte Angebote verwenden.
 
 - Fügen Sie die Feldergruppe hinzu:
 Erlebnisereignis - Interaktionen bei Vorschlägen
