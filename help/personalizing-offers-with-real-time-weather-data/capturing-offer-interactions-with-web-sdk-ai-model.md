@@ -54,7 +54,7 @@ Anstatt ein neues Schema zu erstellen, wird das vorhandene Erlebnisereignisschem
 
 In Adobe Experience Platform:
 
-- Öffnen Sie das vorhandene _&#x200B;**Wetter-Schema**&#x200B;_ Erlebnisereignis-Schema, das Sie für wetterbasierte Angebote verwenden.
+- Öffnen Sie das vorhandene Erlebnisereignis-Schema _**Wetter-Schema**_, das Sie für wetterbasierte Angebote verwenden.
 
 - Fügen Sie die Feldergruppe hinzu:
 Erlebnisereignis - Interaktionen bei Vorschlägen
@@ -73,7 +73,7 @@ Diese optimierte Einrichtung stellt sicher, dass alle Entscheidungs- und Wettere
 
 ## Erfassen von Angebotsereignissen (Impressionen)
 
-Die HTML-Struktur des Angebots wurde geändert, um interaktive Elemente einzuschließen - insbesondere `<a>`- und `<button>`-Tags -, sodass Benutzende mit dem Angebot interagieren können (z. B. Schaltflächen „Angebot anfordern“ oder „Mehr erfahren„).
+Die HTML-Struktur des Angebots wurde geändert, um interaktive Elemente einzuschließen - insbesondere `<a>`- und `<button>`-Tags -, sodass Benutzende mit dem Angebot interagieren können (z. B. Schaltflächen „Angebot beanspruchen“ oder „Mehr erfahren„).
 
 Jede Schaltfläche enthält das Attribut data-offer-id , sodass die entsprechende Interaktion ordnungsgemäß verfolgt werden kann.
 
@@ -115,7 +115,7 @@ alloy("sendEvent", {
 
 ## Klickereignisse für Angebote (Interaktionen) erfassen
 
-Um zu verfolgen, wann ein Benutzer auf ein Angebot klickt, haben wir die vorhandene JavaScript aktualisiert, um auf Klicks sowohl auf `<a>` als auch auf `<button>` zu warten, die im Angebotscontainer gerendert werden.
+Um zu verfolgen, wann ein Benutzer auf ein Angebot klickt, haben wir die vorhandene JavaScript aktualisiert, um auf Klicks auf sowohl `<a>` als auch `<button>` Elemente zu warten, die im Angebotscontainer gerendert werden.
 
 Wenn ein Klick erkannt wird, wird mithilfe der Adobe Web SDK ein decisioning.propositionInteract-Ereignis gesendet. Das Ereignis enthält die erforderliche Interact: 1-Markierung und verweist auf die spezifische Angebots-ID und den Entscheidungsumfang.
 
@@ -174,4 +174,4 @@ Dieses KI-Modell wird in einer Rangfolgenformel oder Auswahlstrategie referenzie
 
 ## Testen der Lösung
 
-Fügen Sie die [aktualisierte JavaScript-Datei](assets/ai-model.js) in die [vorhandene Webseite“ &#x200B;](assets/weather-offers.html)
+[Aktualisierte JavaScript-Datei](assets/ai-model.js) in die [vorhandene Web-Seite](assets/weather-offers.html) einschließen
