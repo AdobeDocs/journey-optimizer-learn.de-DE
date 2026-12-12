@@ -36,4 +36,4 @@ ht-degree: 0%
 
 In dieser Übung verwenden Sie die Auswahlstrategie in einer verhaltensgesteuerten Journey für den SMS-Angebotsversand erneut.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509233/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509241/?captions=ger&learn=on&enablevpops)
